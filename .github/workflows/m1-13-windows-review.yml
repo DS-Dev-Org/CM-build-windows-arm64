@@ -1,7 +1,7 @@
 name: M1-13 Windows ARM64 核对 xtask 暂存及全量程序
 on:
   push:
-    branches: [validation/m1-13-windows-identity-audit]
+    branches: [validation/m1-13-windows-identity-audit-five]
 cache-mode: none
 permissions:
   contents: read
